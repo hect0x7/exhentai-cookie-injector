@@ -1,0 +1,14 @@
+# Sensitive Data
+cookies.json
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+
+# OS Files
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log

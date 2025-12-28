@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "ExHentai Cookie Injector",
+  "version": "1.0",
+  "description": "Injects cookies into exhentai.org when the page is empty.",
+  "permissions": [
+    "cookies"
+  ],
+  "host_permissions": [
+    "https://exhentai.org/*",
+    "http://exhentai.org/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://exhentai.org/*", "http://exhentai.org/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "48": "icon.png"
+  }
+}
