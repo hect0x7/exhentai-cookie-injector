@@ -68,15 +68,15 @@ Before using the extension, you must provide your own cookies.
 > [!IMPORTANT]
 > **Never share your `cookies.json` file.** It contains your session credentials which allow access to your account.
 
-## � Privacy Policy
+## 🔒 Privacy Policy
 
 This extension operates **100% locally** on your device.
 
-- **No Data Collection**: No cookies, credentials, or browsing history are sent to any external server.
-- **Local Operation**: All logic (injecting cookies, reloading) happens within your browser.
-- **Open Source**: The code is fully open source, so you can verify the safety of the implementation yourself.
+-   **No Data Collection**: No cookies, credentials, or browsing history are sent to any external server.
+-   **Local Operation**: All logic (injecting cookies, reloading) happens within your browser.
+-   **Open Source**: The code is fully open source, so you can verify the safety of the implementation yourself.
 
-## �🛠 Usage
+## 🛠 Usage
 
 1.  Open `https://exhentai.org`.
 2.  If your session is lost (white page), the extension will kick in.
